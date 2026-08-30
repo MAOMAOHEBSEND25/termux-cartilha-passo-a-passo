@@ -1,0 +1,47 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+.directory
+
+# Arquivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Arquivos de build/compilação
+dist/
+build/
+*.o
+*.a
+*.so
+
+# Dependências
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# Arquivos temporários
+*.tmp
+*.temp
+.temp/
+
+# Logs
+*.log
+logs/
+
+# Segurança
+.env
+.env.local
+secrets.txt
+.credentials
+
+# Arquivos de sistema Android/Termux
+.termuxrc
+.bashrc.bak
